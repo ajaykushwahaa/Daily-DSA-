@@ -1,8 +1,11 @@
 package StringAll;
 
-public class Ajay {
+public class ajay {
     public static void main(String[] args) {
-        System.out.println("ajay");
+        StringBuilder sb= new StringBuilder("Ajay");
+        System.out.println(sb);
+        sb.append("Kushwhaha");
+        System.out.println(sb);
     }
     
 }
